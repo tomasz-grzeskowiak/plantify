@@ -1,0 +1,12 @@
+node_modules/
+dist/
+bin/
+obj/
+.vs/
+__pycache__/
+*.pyc
+.venv/
+.pio/
+.env
+.env.*
+!.env.example

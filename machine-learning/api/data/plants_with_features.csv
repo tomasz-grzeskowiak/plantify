@@ -1,0 +1,210 @@
+display_name,care_group,tempmax.celsius,tempmin.celsius,temp_range,temp_mid,ideal_light_score,tolerated_light_score,watering_score,climate_score
+Aeschynanthus lobianus,0,32,14,18,23.0,3,4,2,4
+Adiantum raddianum (Delta maidenhair),0,30,12,18,21.0,3,1,1,4
+Aechmea fatsiata,0,30,12,18,21.0,3,1,2,5
+Agave angustilolia Marginata (Century plant),2,35,5,30,20.0,5,4,5,4
+Aechmea ramosa,0,30,12,18,21.0,3,1,2,3
+Aechmea fasciata,0,30,12,18,21.0,3,1,2,5
+Agave filifera (Century plant),2,35,5,30,20.0,5,4,5,2
+Adiantum hispidulum (Autralian maidenhair),0,30,12,18,21.0,3,1,1,4
+Agave attenuata (Century plant),2,35,5,30,20.0,5,4,5,2
+Aglaonema (Amelia),4,28,18,10,23.0,3,1,2,4
+Aglaonema (Painted Princess),4,28,18,10,23.0,3,1,2,4
+Aglaonema (Queen of Siam),4,28,18,10,23.0,3,1,2,4
+Aglaonema (Jewel of India),4,28,18,10,23.0,3,1,2,4
+Aglaonema (Patricia),4,28,18,10,23.0,3,1,2,4
+Aglaonema (Green Lady),4,28,18,10,23.0,3,1,2,4
+Aglaonema (Black Lance),4,28,18,10,23.0,3,1,2,4
+Aglaonema (Silver Queen),4,28,18,10,23.0,3,1,2,4
+Aglaonema (Rapsody in Green),4,28,18,10,23.0,3,1,2,4
+Aglaonema (Manila Pride),4,28,18,10,23.0,3,1,2,4
+Agave verschaffeltii (Century plant),2,35,12,23,23.5,5,4,5,2
+Aglaonema (Emerald Beauty),4,28,18,10,23.0,3,1,2,4
+Aglaonema (Jubilee),4,28,18,10,23.0,3,1,2,4
+Agave striata (Nana),2,35,12,23,23.5,5,4,5,2
+Aglaonema (Abidjan),4,28,18,10,23.0,3,1,2,4
+Aglaonema (Maria Chirstina),4,28,18,10,23.0,3,1,2,4
+Alocasia nebula Imperialis,0,28,15,13,21.5,3,4,2,5
+Aglaonema (Emerald Isle),4,28,18,10,23.0,3,1,2,4
+Aglaonema (Mary Ann),4,28,18,10,23.0,3,1,2,4
+Allamanda nerifolia,3,30,10,20,20.0,5,4,2,4
+Aglaonema (BJ Freeman),4,28,18,10,23.0,3,1,2,4
+Aglaonema (Marguerita),4,28,18,10,23.0,3,1,2,4
+Aglaonema (Emerald Star),4,28,18,10,23.0,3,1,2,4
+Aglaonema (Silver Bay),4,28,18,10,23.0,3,1,2,4
+Aspidistra elatior,1,28,8,20,18.0,3,1,3,3
+Anthurium superbum,4,28,18,10,23.0,3,1,3,4
+Caryota mitis,0,25,10,15,17.5,3,1,1,4
+Codiaeum petra,3,28,10,18,19.0,5,4,2,4
+Cereus peruvianus,2,35,5,30,20.0,5,4,4,2
+Blechnum gibbum (Dwarf tree fern),0,30,10,20,20.0,3,1,1,5
+Chamaedorea elegans (Parlor palm),1,28,5,23,16.5,3,1,2,4
+Calathea veitchiana,0,25,10,15,17.5,3,1,2,4
+Calathea pictura Argentea,0,25,10,15,17.5,3,1,2,4
+Bougainvillea (Paper flower),3,32,10,22,21.0,5,4,2,4
+ Chamaedorea seifrizii (Reed Palm),0,30,10,20,20.0,3,1,2,4
+ Alocasia X amazonica,0,28,15,13,21.5,3,1,2,5
+Anthurium X (Wax flower),4,22,18,4,20.0,3,1,3,4
+Anthurium hookeri (Cabbage Anthurium) #1,4,28,18,10,23.0,3,1,3,5
+Cissus rhombifolia (Ellen Danica),1,28,10,18,19.0,3,1,3,3
+Cereus peruvianus Monstrosus,2,35,5,30,20.0,5,4,4,2
+Chamaedorea erumpens,0,28,10,18,19.0,3,1,2,4
+Calathea stromata,0,25,10,15,17.5,3,1,2,4
+Codiaeum,3,28,10,18,19.0,5,4,2,4
+Calathea rufibarba,0,25,10,15,17.5,3,1,2,4
+Alocasias X Amazonica var,0,28,15,13,21.5,3,1,2,5
+Crassula argentea #1,2,35,12,23,23.5,5,4,5,1
+Alocasias X Amazonica,0,28,15,13,21.5,3,1,2,5
+Cissus rhombifolia,0,28,10,18,19.0,3,1,3,4
+Anthurium schlechtendalii (Cabbage Anthurium),4,28,18,10,23.0,3,1,3,4
+Chamaedorea metallica (Steel palm),0,30,10,20,20.0,3,1,2,4
+Aspidistra elatior Minor (Aspidistra Milky Way),1,28,8,20,18.0,3,1,3,3
+Calathea ornata Rosea lineata,0,25,10,15,17.5,3,1,2,4
+Asplenium nidus,0,28,15,13,21.5,3,1,1,5
+Anthurium hookeri (Cabbage Anthurium) #2,4,28,18,10,23.0,3,1,3,5
+Chlorophytum comosum,1,28,5,23,16.5,3,1,2,3
+Didymochlaena truncatula,1,30,5,25,17.5,5,1,1,5
+Dieffenbachia (Tropic Mary Ann),0,28,12,16,20.0,3,1,3,4
+Dieffenbachia (Star Bright),0,28,12,16,20.0,3,1,3,4
+Dracaena marginata (Tricolor),0,28,10,18,19.0,3,1,3,4
+Dracaena fragrans Massangeana,0,30,10,20,20.0,3,1,3,4
+Dracaena deremensis,0,30,10,20,20.0,3,1,3,4
+Cryptanthus Rose Eliane,1,28,10,18,19.0,3,4,3,4
+Dracaena reflexa (Song of India),3,30,12,18,21.0,5,4,2,4
+Dieffenbachia maculata (Carina),0,28,12,16,20.0,3,1,3,4
+Dracaena reflexa (Song of Jamaica),0,30,12,18,21.0,3,1,2,4
+Cycas revoluta (King sago),1,30,8,22,19.0,2,1,3,3
+Crassula argentea #2,2,35,12,23,23.5,5,4,5,1
+Ctenanthe lubbersiana,0,25,12,13,18.5,3,1,1,4
+Dracaena reflexa,0,30,12,18,21.0,3,1,2,4
+Dracaena deremensis (Gold Star),0,30,10,20,20.0,3,1,3,4
+Cyrtomium falcatum,1,30,5,25,17.5,3,1,2,3
+Dracaena deremensis (Janet Craig Compacta),0,30,10,20,20.0,3,1,3,4
+Davallia trichomannoides (Squirrels foot),0,25,10,15,17.5,3,1,3,4
+Dracaena deremensis (Lisa),0,30,10,20,20.0,3,1,3,4
+Dracaena marginata,0,30,10,20,20.0,3,1,3,4
+Dracaena deremensis (Warneckei),0,30,10,20,20.0,3,1,3,4
+Dracaena deremensis (Lemon Lime),0,30,10,20,20.0,3,1,3,4
+Dieffenbachia maculata (Camille),0,28,12,16,20.0,3,1,3,4
+Dieffenbachia amoena (Tropic Snow),0,28,12,16,20.0,3,1,3,4
+Ficus elastica (Tineke),3,30,10,20,20.0,5,4,3,4
+Dypsis lutescens (Butterfly palm),3,28,10,18,19.0,5,4,1,4
+Epiphyllum,1,32,5,27,18.5,3,4,2,4
+Echinocactus grusonii,2,40,5,35,22.5,5,1,5,2
+Euphorbia milii (Crown of thorns),2,35,12,23,23.5,5,4,5,2
+Epipremnum aureum (Marble Queen),0,30,12,18,21.0,3,1,2,4
+Guzmania (Guzmania Sunnytime),0,30,10,20,20.0,3,1,2,4
+Ficus maclellandii (Amstel King),3,30,10,20,20.0,5,4,1,4
+Guzmania (Guzmania Empire),0,30,10,20,20.0,3,1,2,4
+Ficus benjamina,3,30,10,20,20.0,5,4,1,4
+Fatsia japonica,1,28,8,20,18.0,3,4,2,3
+Euphorbia ammack,2,35,12,23,23.5,5,4,5,2
+Ficus pumila (Curl),3,30,10,20,20.0,5,4,1,4
+Guzmania (Claret),0,30,10,20,20.0,3,1,2,4
+Ficus elastica (Robusta),3,30,10,20,20.0,5,4,3,4
+Hedera canariensis (Montgomery ivy),1,30,5,25,17.5,3,1,2,3
+Epipremnum aureum,0,30,12,18,21.0,3,1,2,4
+Ficus lyrata,3,30,10,20,20.0,5,4,2,4
+Euphorbia ingens,2,35,12,23,23.5,5,4,5,2
+Ficus benjamina (Monique),3,30,10,20,20.0,5,4,1,4
+Guzmania (Mariposa),0,30,10,20,20.0,3,1,2,4
+Ficus maclellandii Alii,3,30,10,20,20.0,5,4,1,4
+Guzmania (Marjan),0,30,10,20,20.0,3,1,2,4
+Ficus benjamina (Midnight),3,30,10,20,20.0,5,4,1,4
+Guzmania (Rana),0,30,10,20,20.0,3,1,2,4
+Ficus elastica (Burgandy),3,30,10,20,20.0,5,4,3,4
+Euphorbia drupifera,2,35,12,23,23.5,5,4,5,2
+Hedera helix (Gold Baby),1,30,5,25,17.5,3,1,2,3
+Maranta leuconeura erythroneura (Pink praying plant),0,28,12,16,20.0,3,1,2,4
+Hedera helix (Hermania),1,30,5,25,17.5,3,1,2,3
+Monstera deliciosa (Mexican Breadfruit),0,32,12,20,22.0,3,1,3,4
+Mandevilla X,3,30,10,20,20.0,5,4,1,4
+Peperomia obtusifolia (Pepper face),0,32,10,22,21.0,3,1,2,4
+Ophiopogon japonicus,1,28,5,23,16.5,3,4,2,3
+Hedychium coronarium (White Ginger),3,30,10,20,20.0,5,4,1,3
+Hedera helix variegata (Variegated English ivy),1,30,5,25,17.5,3,1,2,3
+Pellaea falcata,0,25,12,13,18.5,3,1,1,4
+Hedera helix (Garland),1,30,5,25,17.5,3,1,2,3
+Hoya carnosa Exotica,0,28,12,16,20.0,3,1,3,4
+Nerium oleander (Rose bay),1,30,5,25,17.5,5,1,1,3
+Pachypodium geayi,2,35,8,27,21.5,5,4,5,2
+Licuala spinosa,0,30,15,15,22.5,3,4,2,4
+Philodendron (Imperial Red),4,28,18,10,23.0,3,1,2,4
+Neoregelia Flandria,0,30,12,18,21.0,3,1,2,4
+Liriope muscari Variegata,1,30,8,22,19.0,3,4,2,3
+Philodendron micans,4,28,18,10,23.0,3,1,2,4
+Maranta leuconeura kerchoveana (Herringbone),0,28,12,16,20.0,3,1,2,4
+Neoregelia Victoria Pink,0,30,12,18,21.0,3,1,2,4
+Nolina recurvata (Pony tail),2,32,12,20,22.0,5,4,3,2
+Philodendron (Moonlight),4,28,18,10,23.0,3,1,2,4
+Phalaenopsis X,0,28,12,16,20.0,3,1,3,5
+Hyophorbe verschaffeltii,3,35,10,25,22.5,5,4,2,4
+Hedera helix,1,30,5,25,17.5,3,1,2,3
+Nolina guatemalensis (Pony tail),2,32,12,20,22.0,5,4,3,2
+Medinilla magnifica,3,30,15,15,22.5,5,4,1,4
+Hibiscus rosa sinensis,3,28,10,18,19.0,5,4,1,4
+Nephrolepis exaltata var (Sword fern),0,28,10,18,19.0,3,1,2,4
+Howea forsteriana (Paradise palm),0,28,12,16,20.0,3,1,1,4
+Philodendron,4,28,18,10,23.0,3,1,2,4
+Homalomena,0,28,10,18,19.0,3,1,2,4
+Peperomia clusiifolia,0,32,10,22,21.0,3,1,2,4
+Pandorea jasminoides (Bower of beauty),3,28,8,20,18.0,5,4,2,3
+Neoregelia carolinae var.,0,30,12,18,21.0,3,1,2,4
+Radermachera sinica,3,28,8,20,18.0,5,4,2,3
+Pteris cretica Parkeri,0,28,12,16,20.0,3,1,1,5
+Polystichum tsus simense (Tsu sima holly fern),1,28,-5,33,11.5,3,1,1,3
+Polystichum polyblepharum,1,28,-5,33,11.5,3,1,1,3
+Ravenea rivularis,3,30,8,22,19.0,5,4,1,4
+Polyscias scutellaria (Red Aralia),3,30,12,18,21.0,5,4,2,4
+Pteris cretica Albo lineata,0,28,12,16,20.0,3,1,1,5
+Platycerium bifurcatum,1,30,5,25,17.5,3,1,2,4
+Philodendron Xanadu,4,28,18,10,23.0,3,1,2,4
+Polyscias pinnatta (Lemon Lime),3,30,12,18,21.0,5,4,2,4
+Philodendron Tatei Congo,4,28,18,10,23.0,3,1,2,4
+Sansevieria trifasciata Laurentii,0,35,10,25,22.5,3,1,3,4
+Philodendron pinnatifidum,4,28,18,10,23.0,3,1,2,4
+Podocarpus gracilior (Buddhist pine),3,30,10,20,20.0,5,4,1,3
+Sansevieria trifasciata Hahnii (Snake plant),0,35,10,25,22.5,3,1,3,4
+Sansevieria trifasciata,0,35,10,25,22.5,3,1,3,3
+Polyscias crispata,3,30,12,18,21.0,5,4,2,4
+Phoenix roebellinii,1,28,8,20,18.0,5,1,1,4
+Polyscias pinnata Marginata (Aralia Balfouriana),3,30,12,18,21.0,5,4,2,4
+Polyscias fruticosa Elegans (Parsley panax),3,30,12,18,21.0,5,4,2,4
+Philodendron selloum,4,28,18,10,23.0,3,1,2,4
+Pteris ensiformis Evergemiensis,0,28,12,16,20.0,3,1,1,5
+Rhapis excelsa,1,30,8,22,19.0,3,1,1,3
+Polyscias fruticosa (Parsley panax),3,30,12,18,21.0,5,4,2,4
+Philodendron scandens oxycardium (Cordatum vine),4,28,18,10,23.0,3,1,2,4
+Veitchia merrillii (Manila palm),3,30,15,15,22.5,5,4,1,4
+Spathiphyllum Lynise,0,28,15,13,21.5,3,1,1,4
+Spathiphyllum Ceres,0,28,15,13,21.5,3,1,1,4
+Vriesea splendens,0,28,15,13,21.5,3,1,2,4
+Trichilia dregei (Christmas bells),0,28,12,16,20.0,3,1,1,5
+Vriesea Ginger,0,28,15,13,21.5,3,1,2,4
+Vriesea Charlotte,0,28,15,13,21.5,3,1,2,4
+Syngonium podophyllum (White Lightning),0,28,12,16,20.0,3,1,2,5
+Syagrus schizophylla,3,30,12,18,21.0,5,4,2,5
+Tillandsia cyanea,0,30,15,15,22.5,3,1,2,5
+Vriesea Christiane,0,28,15,13,21.5,3,1,2,4
+Tillandsia Creation,0,30,15,15,22.5,3,1,2,5
+Xanthosoma lindenii,0,28,12,16,20.0,3,1,2,4
+Schefflera elegantissima,3,28,12,16,20.0,5,4,3,4
+Spathiphyllum Sensation,0,28,15,13,21.5,3,1,1,4
+Spathiphyllum Starlight #1,0,28,15,13,21.5,3,1,1,4
+Sedum morganianum,2,35,8,27,21.5,5,4,5,2
+Spathiphyllum Domino,0,28,15,13,21.5,3,1,1,4
+Syngonium podophyllum (Pink Allusion),0,28,12,16,20.0,3,1,2,5
+Scindapsus pictus argyraeus (Devils ivy),0,30,12,18,21.0,3,1,3,4
+Xanthorrhoea arborea,2,35,12,23,23.5,5,1,5,2
+Schefflera arboricola Trinette (Yellow parasol plant),3,30,12,18,21.0,5,4,2,4
+Schefflera actinophylla Amate,3,28,12,16,20.0,5,4,2,4
+Schefflera actinophylla Renegade,3,28,12,16,20.0,5,4,2,4
+Sansevieria trifasciata var,0,35,10,25,22.5,3,1,3,4
+Spathiphyllum Supreme,0,28,15,13,21.5,3,1,1,4
+Schefflera arboricola (Parasol plant),3,30,12,18,21.0,5,4,2,4
+Spathiphyllum (Emerald Swirl),0,28,15,13,21.5,3,1,1,4
+Spathiphyllum Starlight #2,0,28,15,13,21.5,3,1,1,4
+Schefflera arboricola (Gold Cappela),3,30,12,18,21.0,5,4,2,4
+Strelitzia nicolai,3,30,12,18,21.0,5,4,2,3
+Zamioculcas zamifolia,0,30,12,18,21.0,3,1,2,4
+Yucca elephantipes (Palm lily),3,30,12,18,21.0,5,4,2,3

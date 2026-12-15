@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package watering;
+import "google/protobuf/timestamp.proto";
+message WateringResponse{
+  string plantMAC = 1;
+  int32 Id = 2;
+  google.protobuf.Timestamp LastWaterTime = 3;
+  google.protobuf.Timestamp PredictedFutureWaterTime = 4;
+  int32 PumpTimeInSeconds = 5;
+  double WaterLevel = 6;
+}
+message PreviousWateringResponses{
+  repeated WateringResponse Readings = 1;
+}

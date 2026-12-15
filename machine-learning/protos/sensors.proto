@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option csharp_namespace = "GrpcService";
+import "google/protobuf/timestamp.proto";
+package sensors;
+
+message SensorResponse {
+   double SoilHumidity = 1;
+   double LightIntensity = 2;
+   double AirHumidity = 3;
+   double Temperature = 4;
+   string plantMAC = 5;
+   int64 Id = 6;
+   google.protobuf.Timestamp Timestamp = 7;
+}
+message PreviousSensorResponses {
+  repeated SensorResponse  Readings= 1;
+}
